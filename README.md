@@ -6,7 +6,7 @@ My journey in tech started when I took the **BS Information Technology** program
 
 ---
 
-## 🎓 Education
+## Education
 - **BS Information Technology**  
   *New Era University*  
   *2024 - Present*
@@ -52,5 +52,5 @@ My journey in tech started when I took the **BS Information Technology** program
 ---
 
 ## Contact Me
--  Facebook: [Facebook Profile](https://www.facebook.com/christian.delacruz201)
+-  Facebook: [Christian Dela Cruz](https://www.facebook.com/christian.delacruz201)
 -  Email: christian.delacruz201@gmail.com
