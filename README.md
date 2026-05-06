@@ -1,6 +1,6 @@
-# 👋 Hi, I'm Christian F. Dela Cruz
+# Hi, I'm Christian F. Dela Cruz
 
-## 💫 About Me
+## About Me
 I am **Christian F. Dela Cruz**, an aspiring IT professional with a strong passion for coding and database management. I thrive on tackling complex problems and crafting elegant solutions.  
 My journey in tech started when I took the **BS Information Technology** program, where I continuously develop my skills in programming, data management, and system design.
 
@@ -13,7 +13,7 @@ My journey in tech started when I took the **BS Information Technology** program
   
 ---
 
-## 📜 Certifications
+## Certifications
 - [NoSQL and DBaaS 101](https://courses.cognitiveclass.ai/certificates/bffd399669574c3ab0ae179767fa5650)
 - [Mind Luster: UI UX Design Introduction](https://www.mindluster.com/student/certificate/d9990b93)
 - [Mind Luster: UX Design for Web Developer](https://www.mindluster.com/student/certificate/fc02a2c0)
@@ -21,9 +21,9 @@ My journey in tech started when I took the **BS Information Technology** program
 
 ---
 
-## 🛠️ Skill Sets
+## Skill Sets
 
-### 💻 Programming
+### Programming
 - Java  
 - JavaScript
 - PHP
@@ -31,17 +31,17 @@ My journey in tech started when I took the **BS Information Technology** program
 - C++
 - C
   
-### 🗄️ Databases
+### Databases
 - IBM DB2 Cloud
 - MongoDB
 - MySQL
 
-### 🌐 Web Development
+### Web Development
 - HTML
 - CSS
 - React Native (Basic)
 
-### 🧰 Tools
+### Tools
 - Lucidchart   
 - Eclipse
 - Git & Github
@@ -51,6 +51,6 @@ My journey in tech started when I took the **BS Information Technology** program
 
 ---
 
-## 📫 Contact Me
-- 🔗 Facebook: [Facebook Profile](https://www.facebook.com/christian.delacruz201)
-- 📧 Email: christian.delacruz201@gmail.com
+## Contact Me
+-  Facebook: [Facebook Profile](https://www.facebook.com/christian.delacruz201)
+-  Email: christian.delacruz201@gmail.com
