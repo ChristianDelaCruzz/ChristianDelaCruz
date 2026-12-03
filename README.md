@@ -32,7 +32,7 @@ My journey in technology started with the **BS Information Technology** program,
 **New Era University**, Quezon City, Philippines
 Bachelor of Science in Information Technology · 2024 to Present
 
-**Valley High Academy, Inc.**
+**Valley High Academy, Inc.**, J.P Rizal St. Manggahan, Rodriguez, Philippines
 Technical-Vocational-Livelihood, Information and Communications Technology · 2022 to 2024
 
 ---
