@@ -108,6 +108,12 @@ Bachelor of Science in Information Technology
 
 2024 – Present | Quezon City, Philippines
 
+**Valley High Academy, Inc.**
+
+Technical-Vocational-Livelihood (TVL), Information and Communications Technology (ICT)
+
+2022 – 2024 | J.P Rizal St. Manggahan, Rodriguez, Philippines
+
 ---
 
 ## 📜 Certificates & Online Learning
